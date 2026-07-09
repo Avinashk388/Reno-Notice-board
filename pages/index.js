@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 // Synchronized Cyber Dark Animations
 const styles = `
@@ -90,6 +91,31 @@ const [filter, setFilter] = useState("All");
             animation: "fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
           }}
         >
+        <div
+  style={{
+    display: "flex",
+    justifyContent: "flex-end",
+    marginBottom: "20px",
+  }}
+>
+  <Link href="/admin">
+    <button
+      style={{
+        padding: "10px 20px",
+        background: "#2563eb",
+        color: "#fff",
+        border: "none",
+        borderRadius: "8px",
+        cursor: "pointer",
+        fontWeight: "600",
+      }}
+    >
+      🔐 Admin
+    </button>
+  </Link>
+</div>
+
+
           {/* Main Title Section */}
           <div style={{ textAlign: "center", marginBottom: "50px" }}>
             <h1
